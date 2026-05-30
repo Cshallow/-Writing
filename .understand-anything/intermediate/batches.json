@@ -1,0 +1,525 @@
+{
+  "schemaVersion": 1,
+  "algorithm": "louvain",
+  "totalFiles": 54,
+  "totalBatches": 5,
+  "exportsByPath": {
+    ".understand-anything/.understandignore": [],
+    "测试.ipynb": [],
+    "app.py": [
+      "generate_with_history",
+      "check_with_progress"
+    ],
+    "check_db.py": [],
+    "chroma_db/6c65f9a1-3e4c-4633-884a-580b37b53351/data_level0.bin": [],
+    "chroma_db/6c65f9a1-3e4c-4633-884a-580b37b53351/header.bin": [],
+    "chroma_db/6c65f9a1-3e4c-4633-884a-580b37b53351/length.bin": [],
+    "chroma_db/6c65f9a1-3e4c-4633-884a-580b37b53351/link_lists.bin": [],
+    "chroma_db/chroma.sqlite3": [],
+    "config.py": [],
+    "experiments/ablation_no_rag.py": [
+      "check_doc_no_rag"
+    ],
+    "experiments/ablation_no_rule.py": [
+      "check_doc_no_rule"
+    ],
+    "experiments/calculate_bleu_rouge.py": [
+      "load_references",
+      "tokenize",
+      "compute_bleu",
+      "compute_rouge_l",
+      "main"
+    ],
+    "experiments/calculate_metrics.py": [
+      "load_truth",
+      "parse_system_output",
+      "calculate_metrics"
+    ],
+    "experiments/error_type_analysis.py": [
+      "load_truth",
+      "check_doc_full",
+      "match_type"
+    ],
+    "experiments/measure_check_time.py": [
+      "load_samples",
+      "test_method"
+    ],
+    "experiments/measure_response_time.py": [
+      "load_instructions",
+      "test_method"
+    ],
+    "experiments/pure_rule_eval.py": [
+      "load_truth",
+      "load_test_samples",
+      "evaluate"
+    ],
+    "experiments/rag_topk_test.py": [
+      "count_semantic_errors"
+    ],
+    "experiments/run_baselines.py": [
+      "load_test_data",
+      "run_experiment"
+    ],
+    "experiments/save_results.py": [],
+    "knowledge_base/__init__.py": [],
+    "knowledge_base/regulations.py": [],
+    "knowledge_base/templates.py": [],
+    "knowledge_base/terms.py": [],
+    "main.py": [],
+    "src/__init__.py": [],
+    "src/checking_pipeline.py": [
+      "check_doc"
+    ],
+    "src/document_loader.py": [
+      "load_and_chunk"
+    ],
+    "src/kb_builder.py": [],
+    "src/llm_client.py": [
+      "call_deepseek"
+    ],
+    "src/rag_retriever.py": [
+      "retrieve",
+      "get_all_knowledge",
+      "retrieve_regulations",
+      "retrieve_templates",
+      "retrieve_terms"
+    ],
+    "src/rule_engine.py": [
+      "check_title",
+      "check_document_number",
+      "check_date_format",
+      "check_oral_language",
+      "check_doc_type_mismatch",
+      "check_multiple_requests",
+      "check_main_receiver",
+      "check_title_elements",
+      "check_bypass_reporting",
+      "check_improper_terms",
+      "run_all_rules"
+    ],
+    "src/utils.py": [],
+    "src/writing_pipeline.py": [
+      "generate_doc"
+    ]
+  },
+  "batches": [
+    {
+      "batchIndex": 1,
+      "files": [
+        {
+          "path": "data/test_instructions.txt",
+          "language": "txt",
+          "sizeLines": 19,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "data/test_references.txt",
+          "language": "txt",
+          "sizeLines": 38,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "data/test_samples.txt",
+          "language": "txt",
+          "sizeLines": 19,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "data/test_samples_truth.csv",
+          "language": "csv",
+          "sizeLines": 33,
+          "fileCategory": "data"
+        }
+      ],
+      "batchImportData": {
+        "data/test_instructions.txt": [],
+        "data/test_references.txt": [],
+        "data/test_samples.txt": [],
+        "data/test_samples_truth.csv": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 2,
+      "files": [
+        {
+          "path": "docs/法规条例.txt",
+          "language": "txt",
+          "sizeLines": 54,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "docs/范文_函.txt",
+          "language": "txt",
+          "sizeLines": 65,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "docs/范文_批复.txt",
+          "language": "txt",
+          "sizeLines": 58,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "docs/范文_报告.txt",
+          "language": "txt",
+          "sizeLines": 233,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "docs/范文_纪要.txt",
+          "language": "txt",
+          "sizeLines": 89,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "docs/范文_请示.txt",
+          "language": "txt",
+          "sizeLines": 0,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "docs/范文_通报.txt",
+          "language": "txt",
+          "sizeLines": 0,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "docs/范文_通知.txt",
+          "language": "txt",
+          "sizeLines": 179,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "docs/规范用语.txt",
+          "language": "txt",
+          "sizeLines": 116,
+          "fileCategory": "docs"
+        }
+      ],
+      "batchImportData": {
+        "docs/法规条例.txt": [],
+        "docs/范文_函.txt": [],
+        "docs/范文_批复.txt": [],
+        "docs/范文_报告.txt": [],
+        "docs/范文_纪要.txt": [],
+        "docs/范文_请示.txt": [],
+        "docs/范文_通报.txt": [],
+        "docs/范文_通知.txt": [],
+        "docs/规范用语.txt": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 3,
+      "files": [
+        {
+          "path": "results/ablation_no_rag.csv",
+          "language": "csv",
+          "sizeLines": 439,
+          "fileCategory": "data"
+        },
+        {
+          "path": "results/ablation_no_rule.csv",
+          "language": "csv",
+          "sizeLines": 355,
+          "fileCategory": "data"
+        },
+        {
+          "path": "results/experiment_results.csv",
+          "language": "csv",
+          "sizeLines": 3227,
+          "fileCategory": "data"
+        }
+      ],
+      "batchImportData": {
+        "results/ablation_no_rag.csv": [],
+        "results/ablation_no_rule.csv": [],
+        "results/experiment_results.csv": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 4,
+      "files": [
+        {
+          "path": ".claude/settings.local.json",
+          "language": "json",
+          "sizeLines": 9,
+          "fileCategory": "config"
+        },
+        {
+          "path": ".understand-anything/.understandignore",
+          "language": "unknown",
+          "sizeLines": 17,
+          "fileCategory": "code"
+        },
+        {
+          "path": "测试.ipynb",
+          "language": "ipynb",
+          "sizeLines": 92,
+          "fileCategory": "code"
+        },
+        {
+          "path": "app.py",
+          "language": "python",
+          "sizeLines": 217,
+          "fileCategory": "code"
+        },
+        {
+          "path": "check_db.py",
+          "language": "python",
+          "sizeLines": 22,
+          "fileCategory": "code"
+        },
+        {
+          "path": "chroma_db/6c65f9a1-3e4c-4633-884a-580b37b53351/data_level0.bin",
+          "language": "bin",
+          "sizeLines": 0,
+          "fileCategory": "code"
+        },
+        {
+          "path": "chroma_db/6c65f9a1-3e4c-4633-884a-580b37b53351/header.bin",
+          "language": "bin",
+          "sizeLines": 0,
+          "fileCategory": "code"
+        },
+        {
+          "path": "chroma_db/6c65f9a1-3e4c-4633-884a-580b37b53351/length.bin",
+          "language": "bin",
+          "sizeLines": 0,
+          "fileCategory": "code"
+        },
+        {
+          "path": "chroma_db/6c65f9a1-3e4c-4633-884a-580b37b53351/link_lists.bin",
+          "language": "bin",
+          "sizeLines": 0,
+          "fileCategory": "code"
+        },
+        {
+          "path": "chroma_db/chroma.sqlite3",
+          "language": "sqlite3",
+          "sizeLines": 9893,
+          "fileCategory": "code"
+        },
+        {
+          "path": "config.py",
+          "language": "python",
+          "sizeLines": 20,
+          "fileCategory": "code"
+        },
+        {
+          "path": "experiments/ablation_no_rag.py",
+          "language": "python",
+          "sizeLines": 51,
+          "fileCategory": "code"
+        },
+        {
+          "path": "experiments/ablation_no_rule.py",
+          "language": "python",
+          "sizeLines": 49,
+          "fileCategory": "code"
+        },
+        {
+          "path": "experiments/calculate_bleu_rouge.py",
+          "language": "python",
+          "sizeLines": 85,
+          "fileCategory": "code"
+        },
+        {
+          "path": "experiments/calculate_metrics.py",
+          "language": "python",
+          "sizeLines": 190,
+          "fileCategory": "code"
+        },
+        {
+          "path": "experiments/error_type_analysis.py",
+          "language": "python",
+          "sizeLines": 114,
+          "fileCategory": "code"
+        },
+        {
+          "path": "experiments/measure_check_time.py",
+          "language": "python",
+          "sizeLines": 79,
+          "fileCategory": "code"
+        },
+        {
+          "path": "experiments/measure_response_time.py",
+          "language": "python",
+          "sizeLines": 81,
+          "fileCategory": "code"
+        },
+        {
+          "path": "experiments/pure_rule_eval.py",
+          "language": "python",
+          "sizeLines": 104,
+          "fileCategory": "code"
+        },
+        {
+          "path": "experiments/rag_topk_test.py",
+          "language": "python",
+          "sizeLines": 60,
+          "fileCategory": "code"
+        },
+        {
+          "path": "experiments/run_baselines.py",
+          "language": "python",
+          "sizeLines": 129,
+          "fileCategory": "code"
+        },
+        {
+          "path": "experiments/save_results.py",
+          "language": "python",
+          "sizeLines": 0,
+          "fileCategory": "code"
+        },
+        {
+          "path": "knowledge_base/__init__.py",
+          "language": "python",
+          "sizeLines": 0,
+          "fileCategory": "code"
+        },
+        {
+          "path": "knowledge_base/regulations.py",
+          "language": "python",
+          "sizeLines": 17,
+          "fileCategory": "code"
+        },
+        {
+          "path": "knowledge_base/templates.py",
+          "language": "python",
+          "sizeLines": 19,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        ".claude/settings.local.json": [],
+        ".understand-anything/.understandignore": [],
+        "测试.ipynb": [],
+        "app.py": [],
+        "check_db.py": [],
+        "chroma_db/6c65f9a1-3e4c-4633-884a-580b37b53351/data_level0.bin": [],
+        "chroma_db/6c65f9a1-3e4c-4633-884a-580b37b53351/header.bin": [],
+        "chroma_db/6c65f9a1-3e4c-4633-884a-580b37b53351/length.bin": [],
+        "chroma_db/6c65f9a1-3e4c-4633-884a-580b37b53351/link_lists.bin": [],
+        "chroma_db/chroma.sqlite3": [],
+        "config.py": [],
+        "experiments/ablation_no_rag.py": [],
+        "experiments/ablation_no_rule.py": [],
+        "experiments/calculate_bleu_rouge.py": [],
+        "experiments/calculate_metrics.py": [],
+        "experiments/error_type_analysis.py": [],
+        "experiments/measure_check_time.py": [],
+        "experiments/measure_response_time.py": [],
+        "experiments/pure_rule_eval.py": [],
+        "experiments/rag_topk_test.py": [],
+        "experiments/run_baselines.py": [],
+        "experiments/save_results.py": [],
+        "knowledge_base/__init__.py": [],
+        "knowledge_base/regulations.py": [],
+        "knowledge_base/templates.py": []
+      },
+      "neighborMap": {}
+    },
+    {
+      "batchIndex": 5,
+      "files": [
+        {
+          "path": "knowledge_base/terms.py",
+          "language": "python",
+          "sizeLines": 14,
+          "fileCategory": "code"
+        },
+        {
+          "path": "main.py",
+          "language": "python",
+          "sizeLines": 0,
+          "fileCategory": "code"
+        },
+        {
+          "path": "README.md",
+          "language": "markdown",
+          "sizeLines": 129,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "requirements.txt",
+          "language": "txt",
+          "sizeLines": 28,
+          "fileCategory": "docs"
+        },
+        {
+          "path": "src/__init__.py",
+          "language": "python",
+          "sizeLines": 0,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/checking_pipeline.py",
+          "language": "python",
+          "sizeLines": 47,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/document_loader.py",
+          "language": "python",
+          "sizeLines": 22,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/kb_builder.py",
+          "language": "python",
+          "sizeLines": 30,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/llm_client.py",
+          "language": "python",
+          "sizeLines": 19,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/rag_retriever.py",
+          "language": "python",
+          "sizeLines": 69,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/rule_engine.py",
+          "language": "python",
+          "sizeLines": 147,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/utils.py",
+          "language": "python",
+          "sizeLines": 0,
+          "fileCategory": "code"
+        },
+        {
+          "path": "src/writing_pipeline.py",
+          "language": "python",
+          "sizeLines": 41,
+          "fileCategory": "code"
+        }
+      ],
+      "batchImportData": {
+        "knowledge_base/terms.py": [],
+        "main.py": [],
+        "README.md": [],
+        "requirements.txt": [],
+        "src/__init__.py": [],
+        "src/checking_pipeline.py": [],
+        "src/document_loader.py": [],
+        "src/kb_builder.py": [],
+        "src/llm_client.py": [],
+        "src/rag_retriever.py": [],
+        "src/rule_engine.py": [],
+        "src/utils.py": [],
+        "src/writing_pipeline.py": []
+      },
+      "neighborMap": {}
+    }
+  ]
+}

@@ -1,0 +1,352 @@
+{
+  "scriptCompleted": true,
+  "files": [
+    {
+      "path": ".claude/settings.local.json",
+      "language": "json",
+      "sizeLines": 9,
+      "fileCategory": "config"
+    },
+    {
+      "path": ".understand-anything/.understandignore",
+      "language": "unknown",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "测试.ipynb",
+      "language": "ipynb",
+      "sizeLines": 92,
+      "fileCategory": "code"
+    },
+    {
+      "path": "app.py",
+      "language": "python",
+      "sizeLines": 217,
+      "fileCategory": "code"
+    },
+    {
+      "path": "check_db.py",
+      "language": "python",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "chroma_db/6c65f9a1-3e4c-4633-884a-580b37b53351/data_level0.bin",
+      "language": "bin",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "chroma_db/6c65f9a1-3e4c-4633-884a-580b37b53351/header.bin",
+      "language": "bin",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "chroma_db/6c65f9a1-3e4c-4633-884a-580b37b53351/length.bin",
+      "language": "bin",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "chroma_db/6c65f9a1-3e4c-4633-884a-580b37b53351/link_lists.bin",
+      "language": "bin",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "chroma_db/chroma.sqlite3",
+      "language": "sqlite3",
+      "sizeLines": 9893,
+      "fileCategory": "code"
+    },
+    {
+      "path": "config.py",
+      "language": "python",
+      "sizeLines": 20,
+      "fileCategory": "code"
+    },
+    {
+      "path": "data/test_instructions.txt",
+      "language": "txt",
+      "sizeLines": 19,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "data/test_references.txt",
+      "language": "txt",
+      "sizeLines": 38,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "data/test_samples_truth.csv",
+      "language": "csv",
+      "sizeLines": 33,
+      "fileCategory": "data"
+    },
+    {
+      "path": "data/test_samples.txt",
+      "language": "txt",
+      "sizeLines": 19,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/法规条例.txt",
+      "language": "txt",
+      "sizeLines": 54,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/范文_报告.txt",
+      "language": "txt",
+      "sizeLines": 233,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/范文_函.txt",
+      "language": "txt",
+      "sizeLines": 65,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/范文_纪要.txt",
+      "language": "txt",
+      "sizeLines": 89,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/范文_批复.txt",
+      "language": "txt",
+      "sizeLines": 58,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/范文_请示.txt",
+      "language": "txt",
+      "sizeLines": 0,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/范文_通报.txt",
+      "language": "txt",
+      "sizeLines": 0,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/范文_通知.txt",
+      "language": "txt",
+      "sizeLines": 179,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "docs/规范用语.txt",
+      "language": "txt",
+      "sizeLines": 116,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "experiments/ablation_no_rag.py",
+      "language": "python",
+      "sizeLines": 51,
+      "fileCategory": "code"
+    },
+    {
+      "path": "experiments/ablation_no_rule.py",
+      "language": "python",
+      "sizeLines": 49,
+      "fileCategory": "code"
+    },
+    {
+      "path": "experiments/calculate_bleu_rouge.py",
+      "language": "python",
+      "sizeLines": 85,
+      "fileCategory": "code"
+    },
+    {
+      "path": "experiments/calculate_metrics.py",
+      "language": "python",
+      "sizeLines": 190,
+      "fileCategory": "code"
+    },
+    {
+      "path": "experiments/error_type_analysis.py",
+      "language": "python",
+      "sizeLines": 114,
+      "fileCategory": "code"
+    },
+    {
+      "path": "experiments/measure_check_time.py",
+      "language": "python",
+      "sizeLines": 79,
+      "fileCategory": "code"
+    },
+    {
+      "path": "experiments/measure_response_time.py",
+      "language": "python",
+      "sizeLines": 81,
+      "fileCategory": "code"
+    },
+    {
+      "path": "experiments/pure_rule_eval.py",
+      "language": "python",
+      "sizeLines": 104,
+      "fileCategory": "code"
+    },
+    {
+      "path": "experiments/rag_topk_test.py",
+      "language": "python",
+      "sizeLines": 60,
+      "fileCategory": "code"
+    },
+    {
+      "path": "experiments/run_baselines.py",
+      "language": "python",
+      "sizeLines": 129,
+      "fileCategory": "code"
+    },
+    {
+      "path": "experiments/save_results.py",
+      "language": "python",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "knowledge_base/__init__.py",
+      "language": "python",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "knowledge_base/regulations.py",
+      "language": "python",
+      "sizeLines": 17,
+      "fileCategory": "code"
+    },
+    {
+      "path": "knowledge_base/templates.py",
+      "language": "python",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "knowledge_base/terms.py",
+      "language": "python",
+      "sizeLines": 14,
+      "fileCategory": "code"
+    },
+    {
+      "path": "main.py",
+      "language": "python",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "README.md",
+      "language": "markdown",
+      "sizeLines": 129,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "requirements.txt",
+      "language": "txt",
+      "sizeLines": 28,
+      "fileCategory": "docs"
+    },
+    {
+      "path": "results/ablation_no_rag.csv",
+      "language": "csv",
+      "sizeLines": 439,
+      "fileCategory": "data"
+    },
+    {
+      "path": "results/ablation_no_rule.csv",
+      "language": "csv",
+      "sizeLines": 355,
+      "fileCategory": "data"
+    },
+    {
+      "path": "results/experiment_results.csv",
+      "language": "csv",
+      "sizeLines": 3227,
+      "fileCategory": "data"
+    },
+    {
+      "path": "src/__init__.py",
+      "language": "python",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/checking_pipeline.py",
+      "language": "python",
+      "sizeLines": 47,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/document_loader.py",
+      "language": "python",
+      "sizeLines": 22,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/kb_builder.py",
+      "language": "python",
+      "sizeLines": 30,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/llm_client.py",
+      "language": "python",
+      "sizeLines": 19,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/rag_retriever.py",
+      "language": "python",
+      "sizeLines": 69,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/rule_engine.py",
+      "language": "python",
+      "sizeLines": 147,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/utils.py",
+      "language": "python",
+      "sizeLines": 0,
+      "fileCategory": "code"
+    },
+    {
+      "path": "src/writing_pipeline.py",
+      "language": "python",
+      "sizeLines": 41,
+      "fileCategory": "code"
+    }
+  ],
+  "totalFiles": 54,
+  "filteredByIgnore": 0,
+  "estimatedComplexity": "moderate",
+  "stats": {
+    "filesScanned": 54,
+    "byCategory": {
+      "config": 1,
+      "code": 35,
+      "docs": 14,
+      "data": 4
+    },
+    "byLanguage": {
+      "json": 1,
+      "unknown": 1,
+      "ipynb": 1,
+      "python": 28,
+      "bin": 4,
+      "sqlite3": 1,
+      "txt": 13,
+      "csv": 4,
+      "markdown": 1
+    }
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(python)",
+      "Bash(python _gen_flow.py)",
+      "Bash(python -c ' *)"
+    ]
+  }
+}
